@@ -1,0 +1,7 @@
+# Windy-stable: wind compensation with easy flight model.
+# Intent: isolate lateral disturbance handling — high TWR means thrust
+# isn't the problem, only wind compensation matters.
+wind_power: [15.0, 30.0]
+turbulence_power: [2.0, 5.0]
+angular_damping: [3.0, 5.0]
+twr_min: 8.0

@@ -1,0 +1,6 @@
+# Turbulent: angular disturbance handling.
+# Intent: test orientation control — high turbulence with moderate wind
+# and comfortable thrust.
+turbulence_power: [3.0, 5.0]
+wind_power: [0.0, 10.0]
+twr_min: 5.0

@@ -1,0 +1,7 @@
+# Calm-heavy: low TWR without wind confusion.
+# Intent: isolate the challenge of limited thrust — can the agent
+# land softly when it can barely hover?
+wind_power: 0.0
+turbulence_power: 0.0
+twr_min: 1.5
+twr_max: 4.0
