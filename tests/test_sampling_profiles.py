@@ -50,7 +50,7 @@ class TestSamplingProfileLoading:
         assert profile.twr_range == (8.0, float("inf"))
 
     def test_load_by_name_easy(self):
-        """load('easy') should find the builtin easy.yaml profile."""
+        """load('easy') should find lunar_lander/profiles/easy.yaml."""
         profile = SamplingProfile.load("easy")
         # Easy profile should have wind_power=0 and twr_min=8
         assert profile.overrides["wind_power"] == 0.0

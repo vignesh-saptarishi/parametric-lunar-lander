@@ -29,7 +29,7 @@ import yaml
 from parametric_lunar_lander.physics_config import LunarLanderPhysicsConfig
 
 # Directory containing builtin profile YAML files.
-# Resolved relative to this source file — profiles/ is inside the package.
+# Resolved relative to this source file: lunar_lander/src/ -> lunar_lander/profiles/
 _PROFILES_DIR = Path(__file__).parent / "profiles"
 
 # Special keys that aren't physics parameter names — they control

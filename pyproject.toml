@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parametric-lunar-lander"
+version = "0.1.0"
+description = "Gymnasium's LunarLander-v3 with 7 configurable continuous physics parameters for domain randomization and generalization research."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["gymnasium", "lunar-lander", "reinforcement-learning", "domain-randomization", "physics", "parameterized", "box2d"]
+dependencies = [
+    "gymnasium[box2d]>=1.0.0",
+    "numpy>=1.24.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+parametric_lunar_lander = ["profiles/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
